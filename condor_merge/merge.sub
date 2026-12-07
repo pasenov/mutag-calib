@@ -1,0 +1,17 @@
+universe = vanilla
+executable = merge_job.sh
+initialdir = /afs/cern.ch/work/p/pasenov/mutag-calib/mutag-calib/condor_merge
+
++SingularityImage = "/cvmfs/unpacked.cern.ch/gitlab-registry.cern.ch/cms-analysis/general/pocketcoffea:lxplus-el9-latest"
++JobFlavour = "longlunch"
+
+request_cpus = 1
+request_memory = 40GB
+request_disk = 20GB
+
+getenv = True
+output = logs/merge.$(ClusterId).out
+error  = logs/merge.$(ClusterId).err
+log    = logs/merge.$(ClusterId).log
+
+queue
