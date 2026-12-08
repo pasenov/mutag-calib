@@ -1,0 +1,20 @@
+universe = vanilla
+executable = run_job.sh
+initialdir = /afs/cern.ch/work/p/pasenov/mutag-calib/mutag-calib/condor_run
+
++SingularityImage = "/cvmfs/unpacked.cern.ch/gitlab-registry.cern.ch/cms-analysis/general/pocketcoffea:lxplus-el9-latest"
++JobFlavour = "testmatch"
+
+# Passes the VOMS proxy to the worker (needed for XRootD access).
+x509userproxy = $ENV(X509_USER_PROXY)
+
+request_cpus = 1
+request_memory = 8GB
+request_disk = 20GB
+
+getenv = True
+output = logs/run.$(ClusterId).out
+error  = logs/run.$(ClusterId).err
+log    = logs/run.$(ClusterId).log
+
+queue
