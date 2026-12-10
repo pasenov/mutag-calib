@@ -1,6 +1,6 @@
 universe = vanilla
 executable = merge_job.sh
-initialdir = /afs/cern.ch/work/p/pasenov/mutag-calib/mutag-calib/condor_merge
+initialdir = /afs/cern.ch/work/p/pasenov/mutag-calib/mutag-calib/condor_run
 
 +SingularityImage = "/cvmfs/unpacked.cern.ch/gitlab-registry.cern.ch/cms-analysis/general/pocketcoffea:lxplus-el9-latest"
 +JobFlavour = "longlunch"
