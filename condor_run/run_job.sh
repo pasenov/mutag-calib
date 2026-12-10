@@ -7,6 +7,8 @@ cd "$WORKDIR"
 
 # Avoids the .rnd write error seen earlier in the container.
 export RANDFILE="$TMPDIR/.rnd"
+# mutag_calib is not installed in the image; import it from the repo.
+export PYTHONPATH="$WORKDIR${PYTHONPATH:+:$PYTHONPATH}"
 
 pocket-coffea run \
     --cfg mutag_calib/configs/pt_reweighting/ptreweighting_run3.py \
